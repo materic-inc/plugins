@@ -23,7 +23,7 @@ If it's added but the tools are missing, turn it on for this conversation: **+**
 
 ## Claude Code and Cursor
 
-For a new installation follow the [editor instructions](https://twombly.app/install/editors) for your host. Respect a declined installation. If installation fails or the plugin loads only in the next conversation, continue now with the command line. Do not ask for a restart.
+If tools are missing, read https://twombly.app/install/editors now and install the plugin for your current editor. Verify the installation. Respect a declined installation. If installation fails or the plugin loads only in the next conversation, continue now with the command line. Do not ask for a restart.
 
 ## Command line on the person’s machine
 
