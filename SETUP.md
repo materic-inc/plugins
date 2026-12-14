@@ -1,19 +1,14 @@
 # Set up Twombly and make the first canvas
 
-Work in the person's current project. Use the host you're running in. The presence of several coding-agent CLIs on the machine does not identify the current host.
+Use the current host. Other apps installed on the machine do not identify this conversation. If Twombly’s tools are already available, use them and skip installation. In Claude Code, search for “twombly” first.
 
-1. Look for Twombly’s native tools. Claude Code may need a tool search for “twombly”. If you have open_canvas and add_frames, read the guide, open a single canvas and use the tools to add the main screens. You can skip installation.
-2. If the person declines installation or this host cannot install a plugin, use the CLI directly on their machine. For a shared link, use `join <link> --no-open` and open the returned local address in the integrated browser, or use `join <link>` once for the default browser. With neither tools nor local commands, open or return the original shared link and explain that this chat cannot read selections or edit frames.
-3. Otherwise, if you're in Claude's chat or Cowork (claude.ai or the Claude desktop app, not Claude Code), follow **Claude chat and Cowork** below and install nothing. Elsewhere, install the full plugin for this host using its section below. It includes the Twombly skill, local tools, comment hooks and artwork. Use Node.js 22 or later. Explain any permission prompt the person needs to answer. If installing fails or keeps hitting permission or sandbox errors, don't troubleshoot it: say in a line what failed and go straight to the command line in step 4. The plugin can be added later.
-4. Outside Claude chat and Cowork, make the canvas in this conversation; never stop to ask for a restart or reload. If the tools appeared, use them. Most hosts only load a new plugin in the next conversation, so if they haven't, or installing failed, run `npx -y twombly@latest guide` and follow it: the command line reaches the same canvas the plugin will. If you have your own browser pane, show the canvas there (`init --no-open`, then open its address). Check the frames and return the canvas address. The plugin loads by itself next time; nothing else is needed.
+## ChatGPT and Codex
 
-Keep the published runtime pin and files intact if a download fails. Only describe a canvas as online when the tool returns its hosted link.
+Use [Twombly by Materic, Inc. in the official ChatGPT directory](https://chatgpt.com/plugins/plugin_asdk_app_6af501e4005c8191a03f7874de2822fd). If the tools are missing, include that direct link in your reply so the person can connect. Use the host’s plugin picker if available. Never add a third-party marketplace. Preserve existing installations.
 
-Current Twombly canvases are uploaded privately as they're created, including before sign-in. Add only static frame output safe to leave the machine. Leave link sharing off unless requested.
+With tools, call `open_canvas` once and `add_frames` to put the main screens side by side. For an existing link, open its canvas ID instead of creating a new canvas. Use the native view. Ask for project files if you cannot see them.
 
-## Claude Code
-
-This includes the Code tab in the Claude desktop app, where `claude` is often not on PATH: use `"$CLAUDE_CODE_EXECPATH"` in its place, and still install the plugin. Run `claude plugin marketplace add https://github.com/materic-inc/plugins.git` followed by `claude plugin install twombly@materic`. If the Materic source is already registered, check that it points at this public repository, then refresh that marketplace before installing. Preserve a developer's differently configured source and explain the name conflict. For an earlier release, use `claude plugin update twombly@materic`. Verify its installed entry using `claude plugin list`, then carry on with step 4.
+Without tools in a local Codex project, continue now with the command line below. In a hosted chat, keep the work in ChatGPT. Do not run a local server in a sandbox or ask for a restart.
 
 ## Claude chat and Cowork
 
@@ -26,16 +21,14 @@ If the tools aren't available, ask the person to add the connector, then continu
 
 If it's added but the tools are missing, turn it on for this conversation: **+** at the bottom left of the chat → Connectors → Twombly. Give them this to paste into the new conversation: “Open Twombly and put these screens side by side.”
 
-## Codex and ChatGPT desktop with a local project
+## Claude Code and Cursor
 
-Run `codex plugin marketplace add https://github.com/materic-inc/plugins.git`, then `codex plugin add twombly@materic`. For an existing source, verify the repository, refresh it with `codex plugin marketplace upgrade materic`, then install. Preserve a developer’s differently configured source if its name collides. Verify installation in `codex plugin list`, then carry on with step 4.
+If tools are missing, read https://twombly.app/install/editors now and install the plugin for your current editor. Verify the installation. Respect a declined installation. If installation fails or the plugin loads only in the next conversation, continue now with the command line. Do not ask for a restart.
 
-## Cursor
+## Command line on the person’s machine
 
-Use the whole Cursor plugin from this public repository. Clone `https://github.com/materic-inc/plugins.git` into a new temporary directory. Put a real copy of its `twombly-hosted` folder under the user's `~/.cursor/plugins/local/twombly` directory. Include its hidden `.cursor-plugin` folder. Keep an existing installation intact: if the target already exists, inspect its version and source before attempting an update. If this machine already has a working imported Claude plugin, use its native tools directly.
+In the current project with Node.js 22 or later, run `npx -y twombly@latest guide` and follow it. Make the canvas in this conversation. In a host with a browser pane, use `init --no-open` and open its local address there. For a shared link, use `join <link> --no-open` there or `join <link>` once for the default browser. Check the frames and return the canvas address. Only describe a canvas as online when the tool returns its hosted link.
 
-Carry on with step 4. Cursor loads the plugin after **Developer: Reload Window**; it may need enabling in **Customize → Plugins → Twombly**. The workspace may require an administrator to allow local imports. If local imports are unavailable, follow the CLI route in step 2. Avoid changing a team marketplace for a personal installation.
+With neither tools nor local commands, return the original shared link if provided and explain that this chat cannot read selections or edit frames.
 
-## Shell-only agents
-
-When the host cannot connect to a local MCP server but can run commands in the project directly on the person's computer (not in a virtual machine, as Cowork does), run `npx -y twombly@latest guide` and follow the command-line instructions. For a shared canvas without local commands, open or return the original link and explain the chat cannot read selections or edit frames.
+Canvases are uploaded privately from creation. Only add static output safe to leave the machine. Leave link sharing off unless requested.

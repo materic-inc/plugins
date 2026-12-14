@@ -11,27 +11,13 @@ With this plugin:
 
 ## Install
 
-Claude Code:
+[Get Twombly for ChatGPT and Codex](https://chatgpt.com/plugins/plugin_asdk_app_6af501e4005c8191a03f7874de2822fd).
 
-```
-/plugin marketplace add materic-inc/plugins
-/plugin install twombly@materic
-```
-
-Codex and the ChatGPT desktop app:
-
-```
-codex plugin marketplace add materic-inc/plugins
-codex plugin add twombly@materic
-```
-
-Then restart the ChatGPT app and open Plugins → Twombly.
-
-In Cursor, follow the [current setup guide](https://twombly.app/install). It covers installing the full plugin locally while the official listing is unavailable.
+For Claude or Cursor, follow the [setup guide](https://twombly.app/install).
 
 Try: “Put our signup flow on Twombly so I can review every step side by side.”
 
-Canvases live at twombly.app, private to you until you share them. Requires Node.js 22 or later.
+Canvases live at twombly.app, private to you until you share them. The local command line requires Node.js 22 or later.
 
 ## Data and permissions
 

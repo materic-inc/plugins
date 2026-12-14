@@ -164,7 +164,7 @@ When the person says "this" or "these" without naming a frame, run `twombly cont
 
 The person can send a comment straight to you from the canvas; those start with `@agent`. It arrives as `sent` on the result of whichever command you run next: do what it asks, as if they had typed it. `twombly hooks` makes it reach you as it's sent, in Claude Code and Codex. Offer that once, after their first canvas, and run it only if they say yes; `twombly hooks off` undoes it. With the Twombly plugin, or with the canvas open beside the conversation, comments already reach you: don't offer it.
 
-Keep using the CLI when the person is working without a plugin. Run `twombly upgrade` only when they ask to install the plugin.
+Keep using the CLI when the person is working without a plugin. If asked to install Twombly in ChatGPT or Codex, use [the official Twombly plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af501e4005c8191a03f7874de2822fd). For other hosts follow https://twombly.app/install.
 
 Each frame in `context` and `list` has a `source`: the folder or file it was last added or updated from. Edit what built it, rebuild, then `update` the frame. **`null` means it was built elsewhere** (by someone else, on another machine, or before `source` existed): `twombly edit <frame>` puts the built page in `.twombly/work/<frame title>`, exactly as it runs on the canvas, so change it in place. Its scripts are usually minified, so search for what to change, such as a color or some copy. If the person's repo does have the frame's source, change that and rebuild instead, so the change lasts.
 
