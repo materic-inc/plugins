@@ -19,7 +19,7 @@
     "com.openai": {
       "interface": {
         "displayName": "Twombly",
-        "shortDescription": "Design versions side by side",
+        "shortDescription": "Design together in ChatGPT",
         "longDescription": "Get feedback, huddle, and iterate with your team on a canvas beside your agent.",
         "developerName": "Materic, Inc.",
         "category": "Creativity",
