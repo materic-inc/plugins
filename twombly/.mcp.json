@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "twombly@0.5.10",
+        "twombly@0.5.11",
         "mcp"
       ],
       "env": {
