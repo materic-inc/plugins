@@ -11,9 +11,7 @@ With this plugin:
 
 ## Install
 
-[Get Twombly for ChatGPT and Codex](https://chatgpt.com/plugins/plugin_asdk_app_6af501e4005c8191a03f7874de2822fd).
-
-For Claude or Cursor, follow the [setup guide](https://twombly.app/install).
+[Setup guide for your app](https://twombly.app/install) · [ChatGPT and Codex plugin](https://chatgpt.com/plugins/plugin_asdk_app_6af501e4005c8191a03f7874de2822fd)
 
 Try: “Put our signup flow on Twombly so I can review every step side by side.”
 
